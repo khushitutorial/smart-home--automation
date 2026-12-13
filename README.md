@@ -14,4 +14,5 @@ ESP32 se ghar ki lights control karne ka project.
 
 ## Next
 - Relay module added (GPIO 26)
-![Ciruit] (circuit.png)
+  
+ ![Ciruit](circuit.png)
