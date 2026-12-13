@@ -13,4 +13,4 @@ ESP32 se ghar ki lights control karne ka project.
 - Arduino C++
 
 ## Next
-- Relay module se bulb/fan control
+- Relay module added (GPIO 26)
