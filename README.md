@@ -6,7 +6,7 @@ ESP32 se ghar ki lights control karne ka project.
 ## Files
 - blink.ino - LED blink
 - esp32-http-server.ino - WiFi web server, 2 LEDs control
-
+- diagram.json - Wokwi circuit (ESP32, LEDs, relay)
 ## Tools
 - ESP32
 - Wokwi simulator
