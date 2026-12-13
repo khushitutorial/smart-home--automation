@@ -1,4 +1,4 @@
-ESP32 smart home automation project
+
 # ESP32 Smart Home Automation
 
 ESP32 se ghar ki lights control karne ka project.
